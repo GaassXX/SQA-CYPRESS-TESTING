@@ -45,7 +45,7 @@ describe('Pengujian Sistem Perbankan ParaBank', () => {
     }
 
     // =========================================================================
-    // ORANG 1: Registrasi Akun Valid & Formulir Kosong
+    // ORANG 1 (20240801187 - Rizqi Bagas Wicaksono): Registrasi Akun Valid & Formulir Kosong
     // =========================================================================
 
     it('TC01 - Registrasi akun dengan data valid', () => {
@@ -79,7 +79,7 @@ describe('Pengujian Sistem Perbankan ParaBank', () => {
     });
 
     // =========================================================================
-    // ORANG 2: Validasi Nama Depan & Username Duplikat
+    // ORANG 2 (20240801119 - Fadhil Afiq Badruzzaman): Validasi Nama Depan & Username Duplikat
     // =========================================================================
 
     it('TC03 - Registrasi dengan nama depan kosong', () => {
@@ -112,7 +112,7 @@ describe('Pengujian Sistem Perbankan ParaBank', () => {
     });
 
     // =========================================================================
-    // ORANG 3: Validasi Password
+    // ORANG 3 (20240801001 - Salu Rahmawati): Validasi Password
     // =========================================================================
 
     it('TC05 - Password dan konfirmasi password berbeda', () => {
@@ -148,7 +148,7 @@ describe('Pengujian Sistem Perbankan ParaBank', () => {
     });
 
     // =========================================================================
-    // ORANG 4: Autentikasi (Login)
+    // ORANG 4 (20240801010 - Arum Syafitri Puspita Pratiwi): Autentikasi (Login)
     // =========================================================================
 
     it('TC07 - Login menggunakan akun valid', () => {
@@ -172,7 +172,7 @@ describe('Pengujian Sistem Perbankan ParaBank', () => {
     });
 
     // =========================================================================
-    // ORANG 5: Manajemen Rekening
+    // ORANG 5 (20240801095 - Iis Sumarni): Manajemen Rekening
     // =========================================================================
 
     it('TC09 - Membuka rekening baru (Open New Account)', () => {
@@ -211,7 +211,7 @@ describe('Pengujian Sistem Perbankan ParaBank', () => {
     });
 
     // =========================================================================
-    // ORANG 6: Transaksi (Transfer Dana)
+    // ORANG 6 (20240801142 - Aidah Ruhiyah Ramadhani): Transaksi (Transfer Dana)
     // =========================================================================
 
     it('TC11 - Transfer dana antar rekening', () => {
@@ -263,7 +263,7 @@ describe('Pengujian Sistem Perbankan ParaBank', () => {
     });
 
     // =========================================================================
-    // PENUTUP: Logout
+    // BERSAMA / PENUTUP (Seluruh Anggota Kelompok 2): Logout
     // =========================================================================
 
     it('TC13 - Logout dari akun', () => {
